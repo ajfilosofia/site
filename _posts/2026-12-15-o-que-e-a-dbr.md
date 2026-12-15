@@ -1,0 +1,32 @@
+---
+title: "O que é a pesquisa baseada em design?"
+resumo: "Uma breve introdução à DBR"
+---
+
+Suponha que você queira realizar uma investigação educacional que não apenas descreva um fenômeno, mas também o transforme. Para não produzir uma proposta descolada da realidade que pretende impactar, você pode recorrer a abordagens como a pesquisa-ação. Ela envolve os participantes e trabalha em ciclos, mas seu foco é resolver um problema local. Os resultados valem, sobretudo, para aquele contexto. E se você quiser, além de resolver o problema, produzir princípios que outros educadores possam reaproveitar em situações semelhantes? Nesse caso, uma alternativa é a pesquisa baseada em design (Design-Based Research - DBR).
+
+Essa pergunta aponta para um problema recorrente no campo da educação: pesquisas que buscam transformar os contextos pedagógicos muitas vezes têm pouco impacto. Isso porque há um desencontro entre os conhecimentos acadêmicos e a realidade profissional de sala de aula, permeada pelos conhecimentos tácitos construídos experiencialmente. O pesquisador chega nos ambientes educacionais com um aparato metodológico pronto, visando a produção de dados de forma quase extrativista, muitas vezes impondo soluções para problemas mal compreendidos. Isso acaba por refletir em pesquisas que pouco impactam de forma real, não alcançando o alcance pretendido.
+
+Visando responder a esse problema é que é criada uma área de pesquisa no campo da educação: as ciências da aprendizagem. Essa área interdisciplinar aborda os problemas da aprendizagem em uma abordagem naturalística, considerando o lócus de forma dinâmica, permeado por questões que transcendem o âmbito pedagógico. É assim que a pedagogia encontra a psicologia, antropologia, filosofia e comunicação, por exemplo. Cada campo soma às investigações com seus conhecimentos específicos, o que permite sua integração e uma maior compreensão dos problemas enfrentados. 
+
+Para além disso, se a intenção é descrever e transformar o contexto investigado, então é preciso escutar os indivíduos que o habitam e constituem. Não somente numa abordagem de produção de dados, mas de atitude criativa da própria solução para seu problema. E se há alguém que fala, e carrega com seu repertório e vivências a investigação, também há aquele que escuta e mobiliza tudo que foi escutado para conduzir o processo criativo. Essa é a figura do pesquisador, que não pretende permanecer à distância como observador neutro, mas que transforma e é transformado pelo processo investigativo.
+
+Considerando que se trata de uma abordagem que visa transformar uma realidade, sua natureza é aplicada, a partir de um paradigma pragmatista. Isso permite a flexibilidade em termos de métodos e fundamentação, uma vez que o importante é que a proposta atenda às necessidades do problema em questão. É preciso que funcione! 
+
+E para isso, é preciso que se saia do campo da mera especulação. É preciso que a proposta seja testada. Mas não apenas isso: é preciso que seja possível que refinamentos possam ser feitos, de forma a garantir a máxima aderência da intervenção. E é aqui que uma das características mais inovadoras da abordagem DBR se destaca. Trata-se de uma abordagem que não funciona de forma linear, isto é, as "hipóteses" (ou conjecturas, nos termos da DBR), são definidas antes do teste da intervenção, mas podem (e devem) ser modificadas a cada teste e refinamento, de modo a aperfeiçoar a proposta de intervenção pretendida. 
+
+Em outras palavras, **a DBR funciona por ciclos iterativos, de teste avaliação e refinamento, em que o pesquisador interage com os indivíduos que vivem os problemas, para construir uma proposta de intervenção que, de fato, impacte a realidade.**
+
+Mas o que exatamente eu quero dizer quando falo em proposta de intervenção? Em termos dos teóricos da DBR, esta visa a produção de conhecimento por meio da criação de artefatos educacionais. Estes podem ser disciplinas, métodos avaliativos, cursos, currículo, entre outras possibilidades. Esses artefatos não são a finalidade da DBR, mas meios pelos quais o pesquisador é capaz de criar a teoria. A qual também possui diferentes formatos, uma vez que não apenas descreve um acontecimento, mas também prescreve práticas. Estou falando de princípios de design, conceitos, princípios ontológicos, entre outros.
+
+O modo como se organiza a abordagem DBR varia, a depender de quem a conceitua. O que tende a se repetir na literatura são os três momentos de **desenho (design)**, **teste** e **refinamento**. Esses três momentos configuram o que poderíamos chamar de "ciclo iterativo básico", que justamente caracteriza a DBR. Demais atividades que podem complementar essa estrutura ficam a critério do investigador, que se baseia na necessidade do lócus.
+
+E justamente pensando nas necessidades do lócus que o próprio desenho dos procedimentos metodológicos no interior dos ciclos também ficam em aberto. Apesar de ter de dar conta dos três momentos dos ciclos, o pesquisador tem a liberdade de definir como irá proceder. A natureza pragmatista da abordagem permite que em um ciclo seja empregado um estudo de caso, em outro etnografia, ou até cartografia, por exemplo. E a ferramenta disponível para dar conta dessa multiplicidade de dados produzidos de diferentes formas é a **triangulação**.
+
+Nota-se com essa breve apresentação que esse tipo de abordagem requer muito tempo e repertório do pesquisador. É preciso uma certa maturidade para dar conta dos movimentos da pesquisa produzidos pela contingência do meio investigado. Ao mesmo tempo, as transformações no lócus ao longo da pesquisa também trazem significativos desafios. Trata-se de uma abordagem metodológica complexa, sendo indicada principalmente para propostas de doutorado.
+
+Retomando a suposição inicial: se o seu objetivo é transformar um contexto e também gerar conhecimento que outros possam reaproveitar, a DBR é uma opção a considerar. É um modelo de investigação específico, que não é nem melhor nem pior que os demais. Cabe ao investigador avaliar se sua proposta de investigação se adéqua às entregas que a DBR oportuniza. 
+
+Sem pretender entrar em pormenores, essa apresentação buscou responder de forma breve a pergunta sobre o que é a DBR. Há materiais disponíveis que aprofundam o tema na seção [Produções](https://andrewsjobim.com/#publicacoes) deste site.
+
+Qualquer dúvida, não hesite em entrar em [Contato](https://andrewsjobim.com/#contato).
